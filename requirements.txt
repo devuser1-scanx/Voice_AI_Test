@@ -1,0 +1,2 @@
+pipecat-ai[assemblyai,anthropic,silero,webrtc,runner]>=1.19.0
+python-dotenv

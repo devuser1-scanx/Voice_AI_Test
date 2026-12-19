@@ -1,2 +1,5 @@
-pipecat-ai[assemblyai,anthropic,silero,webrtc,runner]>=1.19.0
+pipecat-ai[assemblyai,anthropic,openai,silero,webrtc,runner]>=1.19.0
+anthropic[vertex]
 python-dotenv
+httpx
+tzdata
